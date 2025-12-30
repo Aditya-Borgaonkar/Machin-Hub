@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Hub - Construction Equipment Rental</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-industry"></i>
+                    <h1>Machine Hub</h1>
+                </div>
+                <div class="signup-buttons">
+                    <button class="btn btn-supplier" onclick="signup('supplier')">
+                        <i class="fas fa-warehouse"></i> Supplier
+                    </button>
+                    <button class="btn btn-customer" onclick="signup('customer')">
+                        <i class="fas fa-building"></i> Customer
+                    </button>
+                    <button class="btn btn-both" onclick="signup('both')">
+                        <i class="fas fa-handshake"></i> Both
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide slide1 active"></div>
+            <div class="slide slide2"></div>
+            <div class="slide slide3"></div>
+        </div>
+        <div class="hero-content">
+            <h2>Construction Equipment Rental Platform</h2>
+            <p class="tagline">Connect with verified suppliers and rent heavy machinery</p>
+            <p class="subtitle">Seamless booking experience for all your construction needs</p>
+
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">
+                        <i class="fas fa-tools" style="color: #10b981;"></i>
+                    </div>
+                    <div class="hero-feature-text">1000+ Machines</div>
+                </div>
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">
+                        <i class="fas fa-certificate" style="color: #0ea5e9;"></i>
+                    </div>
+                    <div class="hero-feature-text">Verified</div>
+                </div>
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">
+                        <i class="fas fa-dollar-sign" style="color: #f59e0b;"></i>
+                    </div>
+                    <div class="hero-feature-text">Best Rates</div>
+                </div>
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">
+                        <i class="fas fa-clock" style="color: #8b5cf6;"></i>
+                    </div>
+                    <div class="hero-feature-text">Quick Book</div>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <button class="cta-btn cta-supplier" onclick="signup('supplier')">
+                    <i class="fas fa-clipboard-list"></i> List Your Machine
+                </button>
+                <button class="cta-btn cta-customer" onclick="signup('customer')">
+                    <i class="fas fa-search-plus"></i> Find Equipment
+                </button>
+            </div>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active" onclick="changeSlide(0)"></span>
+            <span class="dot" onclick="changeSlide(1)"></span>
+            <span class="dot" onclick="changeSlide(2)"></span>
+        </div>
+    </section>
+
+    <div class="info-strip">
+        <div class="container">
+            <h3>How Machine Hub Works</h3>
+            <div class="info-content">
+                <div class="info-card">
+                    <i class="fas fa-user-plus" style="color: #10b981;"></i>
+                    <h4>For Suppliers</h4>
+                    <p>Register your business, list all available machines with details and pricing, manage bookings through dashboard, receive rental requests instantly, and earn consistent income.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-search-location" style="color: #0ea5e9;"></i>
+                    <h4>For Customers</h4>
+                    <p>Browse through 1000+ verified machines, compare prices and specifications, book instantly with secure payment, get machines delivered to your site, and track rental period easily.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-handshake" style="color: #f59e0b;"></i>
+                    <h4>Seamless Process</h4>
+                    <p>24/7 platform support, verified suppliers and customers, transparent pricing with no hidden charges, flexible rental periods, and secure payment gateway integration.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="categories">
+        <div class="container">
+            <h2>Equipment Categories</h2>
+            <p class="categories-subtitle">Find the perfect equipment for your construction project</p>
+            <div class="category-grid">
+                <div class="category-card">
+                    <h3><i class="fas fa-tractor"></i> Earthmoving Machineries</h3>
+                    <p>Excavation, leveling, site preparation, and foundation works</p>
+                    <button class="toggle-btn" onclick="toggleDetails('earth', this)">
+                        View Details <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div id="earth" class="details">
+                        <div class="machine-item">
+                            <h4>Excavator</h4>
+                            <ul>
+                                <li>Digging & trenching</li>
+                                <li>Foundation excavation</li>
+                                <li>Demolition works</li>
+                            </ul>
+                            <p><strong>Types:</strong> Crawler, Wheeled, Mini</p>
+                        </div>
+                        <div class="machine-item">
+                            <h4>Backhoe Loader</h4>
+                            <ul>
+                                <li>Small excavations</li>
+                                <li>Utility works</li>
+                                <li>Loading & lifting</li>
+                            </ul>
+                        </div>
+                        <div class="machine-item">
+                            <h4>Bulldozer</h4>
+                            <ul>
+                                <li>Land clearing</li>
+                                <li>Pushing soil</li>
+                                <li>Rough grading</li>
+                            </ul>
+                        </div>
+                        <div class="machine-item">
+                            <h4>Motor Grader</h4>
+                            <ul>
+                                <li>Fine leveling</li>
+                                <li>Road formation</li>
+                                <li>Surface finishing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <h3><i class="fas fa-truck-loading"></i> Material Handling</h3>
+                    <p>Lifting, shifting, and transporting construction materials</p>
+                    <button class="toggle-btn" onclick="toggleDetails('material', this)">
+                        View Details <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div id="material" class="details">
+                        <div class="machine-item">
+                            <h4>Cranes</h4>
+                            <ul>
+                                <li>Tower Crane</li>
+                                <li>Mobile Crane</li>
+                                <li>Crawler Crane</li>
+                            </ul>
+                        </div>
+                        <div class="machine-item">
+                            <h4>Dump Truck</h4>
+                            <ul>
+                                <li>Soil transportation</li>
+                                <li>Debris removal</li>
+                                <li>Aggregate transport</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <h3><i class="fas fa-vr-cardboard"></i> Concrete Machineries</h3>
+                    <p>Concrete mixing, pouring, and finishing equipment</p>
+                    <button class="toggle-btn" onclick="toggleDetails('concrete', this)">
+                        View Details <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div id="concrete" class="details">
+                        <p class="coming-soon">Coming Soon</p>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <h3><i class="fas fa-road"></i> Road Construction</h3>
+                    <p>Road building and pavement work machinery</p>
+                    <button class="toggle-btn" onclick="toggleDetails('road', this)">
+                        View Details <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div id="road" class="details">
+                        <p class="coming-soon">Coming Soon</p>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <h3><i class="fas fa-hard-hat"></i> Tunneling Equipment</h3>
+                    <p>Underground construction and tunneling machinery</p>
+                    <button class="toggle-btn" onclick="toggleDetails('tunnel', this)">
+                        View Details <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div id="tunnel" class="details">
+                        <p class="coming-soon">Coming Soon</p>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <h3><i class="fas fa-building"></i> Foundation Equipment</h3>
+                    <p>Deep foundation and piling work machinery</p>
+                    <button class="toggle-btn" onclick="toggleDetails('foundation', this)">
+                        View Details <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div id="foundation" class="details">
+                        <p class="coming-soon">Coming Soon</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="whatsapp-float">
+        <button class="whatsapp-btn" onclick="openWhatsApp()">
+            <i class="fab fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <footer>
+        <div class="container">
+            <h3>Machine Hub</h3>
+            <p>&copy; 2024 Machine Hub. All rights reserved.</p>
+            <p>Connecting Suppliers and Customers for Construction Equipment Rental</p>
+            <p style="margin-top: 16px;">contact@machinehub.com • +91-9373761594</p>
+        </div>
+    </footer>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
